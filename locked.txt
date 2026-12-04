@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+68b90d7e957f5ebf0fbf9a4104f2c41ff3f0f3a7b4ff477f68ca950d59c251bc  Theorems/Lauricella/A.lean
+a073da0de69375835a3f9a6ee7216951b7837da5db9193c47e300f8ef0f53c8e  Theorems/Lauricella/B.lean
+818c178c71a242d329012751ded030111abad934f8b296e417954f07378ddcf7  Theorems/Lauricella/Equiv.lean
