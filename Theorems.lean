@@ -2,3 +2,4 @@
 import Theorems.Lauricella.A
 import Theorems.Lauricella.B
 import Theorems.Lauricella.Equiv
+import Theorems.Lauricella.Proof

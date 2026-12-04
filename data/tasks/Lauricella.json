@@ -1,0 +1,14 @@
+{
+  "slug": "Lauricella",
+  "issue": "TuriMath/lauricella-theorem#1",
+  "tier": 3,
+  "source": "G. Lauricella, Rend. Lincei Ser. 5 Vol. 21 (1912), 675-685; Wikipedia 'Lauricella's theorem'",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["HilbertBasis.mkOfOrthogonalEqBot", "HilbertBasis.coe_mkOfOrthogonalEqBot", "HilbertBasis.hasSum_repr", "HasSum.tendsto_sum_nat", "Tendsto.inner", "inner_sum", "inner_smul_right", "tendsto_nhds_unique"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Forward direction: closed orthonormal sequence is a Hilbert basis, Fourier series converges (the known system v is not needed). Converse: x orthogonal to u is orthogonal to each v_j by continuity of the inner product along the convergent partial sums, then closedness of v. First attempt compiled after fixing small API/typeclass issues."
+}
